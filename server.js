@@ -10,6 +10,10 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+app.get("/", (req, res) => {
+    res.send("ResIQ AI Backend Running");
+});
+
 app.post("/generate", async (req, res) => {
 
     try {
